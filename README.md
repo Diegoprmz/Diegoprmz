@@ -39,6 +39,31 @@ Fundador de **[Dipzon.Dev](https://dipzon.dev)**, agencia digital en Ciudad de M
 | Certificación | Emisor | Fecha | Verificar | PDF |
 |---|---|---|---|---|
 | **Aprende SQL** (29 lecciones, 112 ejercicios, 7 exámenes) | midudev | dic 2026 | [Enlace](https://www.aprendesql.dev/certificado/6dc59895-1545-455d-b2e0-fe652a09752f) | [PDF](./certificados/aprende-sql.pdf) |
+| **Formación Front-end** (9 cursos, 82 h) | Alura LATAM | jun 2024 | [Enlace](https://app.aluracursos.com/user/Dipzon03/degree-frontend-15700/certificate) | [PDF](./certificados/alura/00-formacion-frontend.pdf) |
+
+<details>
+<summary>Los 16 cursos de Alura (9 forman la Formación Front-end: del 3 al 6 y del 10 al 14)</summary>
+
+| # | Curso | Fecha | Horas | Verificar | PDF |
+|---|---|---|---|---|---|
+| 1 | Lógica de programación: sumérgete en la programación con JavaScript | 25 ene 2024 | 8 h | [Enlace](https://app.aluracursos.com/user/Dipzon03/course/logica-programacion-sumergete-programacion-javascript/certificate) | [PDF](./certificados/alura/01-logica-programacion-1.pdf) |
+| 2 | Lógica de programación: explorar funciones y listas | 6 feb 2024 | 8 h | [Enlace](https://app.aluracursos.com/user/Dipzon03/course/logica-programacion-explorar-funciones-listas/certificate) | [PDF](./certificados/alura/02-logica-programacion-2.pdf) |
+| 3 | HTML5 y CSS3 parte 1: Mi primera página web | 12 feb 2024 | 8 h | [Enlace](https://app.aluracursos.com/certificate/Dipzon03/html5-css3-primera-pagina-web) | [PDF](./certificados/alura/03-html-css-1.pdf) |
+| 4 | HTML5 y CSS3 parte 2: Posicionamiento, listas y navegación | 15 feb 2024 | 8 h | [Enlace](https://app.aluracursos.com/certificate/Dipzon03/html5-css3-posicionamiento-listas-navegacion) | [PDF](./certificados/alura/04-html-css-2.pdf) |
+| 5 | HTML5 y CSS3 parte 3: Formularios y tablas | 18 feb 2024 | 8 h | [Enlace](https://app.aluracursos.com/certificate/Dipzon03/html5-css3-formularios-tablas) | [PDF](./certificados/alura/05-html-css-3.pdf) |
+| 6 | HTML5 y CSS3 parte 4: Avanzando en CSS | 21 feb 2024 | 10 h | [Enlace](https://app.aluracursos.com/certificate/Dipzon03/html5-css3-avanzando-css) | [PDF](./certificados/alura/06-html-css-4.pdf) |
+| 7 | Git y GitHub: repositorio, commit y versiones | 1 mar 2024 | 6 h | [Enlace](https://app.aluracursos.com/certificate/Dipzon03/git-github-repositorio-commit-versiones) | [PDF](./certificados/alura/07-git-github.pdf) |
+| 8 | Foco: enfocarse trae más resultados para el día a día | 4 mar 2024 | 8 h | [Enlace](https://app.aluracursos.com/certificate/Dipzon03/foco-habito-dia-a-dia) | [PDF](./certificados/alura/08-foco.pdf) |
+| 9 | HTML y CSS: ambientes de desarrollo, estructura de archivos y tags | 11 abr 2024 | 6 h | [Enlace](https://app.aluracursos.com/certificate/Dipzon03/html-css-desarrollo-estructura-archivos-tags) | [PDF](./certificados/alura/09-html-css-ambientes.pdf) |
+| 10 | Flexbox: posicione elementos en la pantalla | 20 abr 2024 | 8 h | [Enlace](https://app.aluracursos.com/certificate/Dipzon03/flexbox-posicione-elementos-pantalla) | [PDF](./certificados/alura/10-flexbox.pdf) |
+| 11 | Layouts responsivos: trabajando con layouts mobile | 24 abr 2024 | 10 h | [Enlace](https://app.aluracursos.com/certificate/Dipzon03/layouts-responsivos-layouts-mobile) | [PDF](./certificados/alura/11-layouts-responsivos.pdf) |
+| 12 | Arquitectura CSS: descomplicando los problemas | 28 may 2024 | 10 h | [Enlace](https://app.aluracursos.com/certificate/Dipzon03/arquitectura-css-descomplicando-los-problemas) | [PDF](./certificados/alura/12-arquitectura-css.pdf) |
+| 13 | JavaScript para web: crea páginas dinámicas | 30 may 2024 | 8 h | [Enlace](https://app.aluracursos.com/certificate/Dipzon03/javascript-web-paginas-dinamicas) | [PDF](./certificados/alura/13-javascript-para-web.pdf) |
+| 14 | JS en la Web: manipulación del DOM con JavaScript | 11 jun 2024 | 6 h | [Enlace](https://app.aluracursos.com/certificate/Dipzon03/js-web-manipulacion-dom-javascript) | [PDF](./certificados/alura/14-js-manipulacion-dom.pdf) |
+| 15 | HTTP: la base de internet | 19 jun 2024 | 8 h | [Enlace](https://app.aluracursos.com/certificate/Dipzon03/http-base-internet) | [PDF](./certificados/alura/15-http.pdf) |
+| 16 | JS en la Web: almacenando datos en el navegador | 28 jun 2024 | 10 h | [Enlace](https://app.aluracursos.com/certificate/Dipzon03/js-web-almacenando-datos-navegador) | [PDF](./certificados/alura/16-js-almacenando-datos.pdf) |
+
+</details>
 
 <!-- Para agregar otra, copia la fila de arriba y guarda el PDF en /certificados -->
 
