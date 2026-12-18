@@ -36,7 +36,13 @@ Fundador de **[Dipzon.Dev](https://dipzon.dev)**, agencia digital en Ciudad de M
 
 ## 🏅 Certificaciones
 
-- [**Aprende SQL**](https://www.aprendesql.dev/certificado/6dc59895-1545-455d-b2e0-fe652a09752f) · 29 lecciones, 112 ejercicios y 7 exámenes (dic 2026)
+| Certificación | Emisor | Fecha | Verificar | PDF |
+|---|---|---|---|---|
+| **Aprende SQL** (29 lecciones, 112 ejercicios, 7 exámenes) | midudev | dic 2026 | [Enlace](https://www.aprendesql.dev/certificado/6dc59895-1545-455d-b2e0-fe652a09752f) | [PDF](./certificados/aprende-sql.pdf) |
+
+<!-- Para agregar otra, copia la fila de arriba y guarda el PDF en /certificados -->
+
+**En progreso:** JavaScript (freeCodeCamp) · Backend y APIs (freeCodeCamp)
 
 ## 📊 GitHub
 
